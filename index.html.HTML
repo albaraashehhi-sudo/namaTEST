@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>NAMA</title>
+
+    <style>
+        *{
+            margin:0;
+            padding:0;
+            box-sizing:border-box;
+            font-family:Arial, Helvetica, sans-serif;
+        }
+
+        body{
+            background:#f5f7fa;
+            color:#333;
+            line-height:1.6;
+        }
+
+        header{
+            background:#00695c;
+            color:white;
+            padding:20px 50px;
+            display:flex;
+            justify-content:space-between;
+            align-items:center;
+        }
+
+        nav a{
+            color:white;
+            text-decoration:none;
+            margin-left:20px;
+            font-weight:bold;
+        }
+
+        nav a:hover{
+            color:#ffd54f;
+        }
+
+        .hero{
+            background:linear-gradient(rgba(0,0,0,.5), rgba(0,0,0,.5)),
+            url("https://images.unsplash.com/photo-1509395176047-4a66953fd231?auto=format&fit=crop&w=1500&q=80");
+            background-size:cover;
+            background-position:center;
+            color:white;
+            text-align:center;
+            padding:120px 20px;
+        }
+
+        .hero h1{
+            font-size:50px;
+            margin-bottom:15px;
+        }
+
+        .hero p{
+            font-size:20px;
+            margin-bottom:25px;
+        }
+
+        .btn{
+            background:#ffb300;
+            color:white;
+            padding:12px 25px;
+            text-decoration:none;
+            border-radius:5px;
+            font-weight:bold;
+        }
+
+        section{
+            padding:60px 10%;
+        }
+
+        h2{
+            text-align:center;
+            margin-bottom:25px;
+            color:#00695c;
+        }
+
+        .cards{
+            display:grid;
+            grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+            gap:20px;
+        }
+
+        .card{
+            background:white;
+            padding:25px;
+            border-radius:10px;
+            box-shadow:0 4px 12px rgba(0,0,0,.1);
+            text-align:center;
+        }
+
+        footer{
+            background:#004d40;
+            color:white;
+            text-align:center;
+            padding:20px;
+            margin-top:30px;
+        }
+
+        @media(max-width:700px){
+            header{
+                flex-direction:column;
+            }
+
+            nav{
+                margin-top:15px;
+            }
+
+            .hero h1{
+                font-size:36px;
+            }
+        }
+    </style>
+
+</head>
+<body>
+
+<header>
+    <h1>NAMA</h1>
+
+    <nav>
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#services">Services</a>
+        <a href="#contact">Contact</a>
+    </nav>
+</header>
+
+<section class="hero" id="home">
+    <h1>Welcome to NAMA</h1>
+    <p>Powering a brighter future with reliable and innovative services.</p>
+
+    <a href="#about" class="btn">Learn More</a>
+</section>
+
+<section id="about">
+    <h2>About NAMA</h2>
+
+    <p style="text-align:center; max-width:800px; margin:auto;">
+        NAMA is committed to providing high-quality services while focusing on
+        innovation, sustainability, and customer satisfaction. Our mission is
+        to deliver reliable solutions that improve everyday life and support
+        future growth.
+    </p>
+
+</section>
+
+<section id="services">
+    <h2>Our Services</h2>
+
+    <div class="cards">
+
+        <div class="card">
+            <h3>⚡ Electricity</h3>
+            <p>Reliable energy services for homes and businesses.</p>
+        </div>
+
+        <div class="card">
+            <h3>💧 Water</h3>
+            <p>Efficient water management and quality supply solutions.</p>
+        </div>
+
+        <div class="card">
+            <h3>🌱 Sustainability</h3>
+            <p>Supporting environmentally friendly and renewable initiatives.</p>
+        </div>
+
+    </div>
+
+</section>
+
+<section id="contact">
+    <h2>Contact Us</h2>
+
+    <p style="text-align:center;">
+        📍 Muscat, Oman<br><br>
+
+        📞 +968 1234 5678<br><br>
+
+        ✉️ info@nama.com
+    </p>
+
+</section>
+
+<footer>
+    <p>&copy; 2026 NAMA. All Rights Reserved.</p>
+</footer>
+
+</body>
+</html>
